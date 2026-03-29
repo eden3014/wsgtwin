@@ -1,0 +1,56 @@
+.test { 
+    color:blanchedalmond;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 50px;
+    font-weight: 200;
+}
+
+
+.centered-div {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 35%;
+}
+
+.tsbetterwork {
+    align-items: flex-start;
+    height: 100vh;
+    display: grid;
+    justify-content: flex-end;
+    position: fixed;
+    top: 10%;
+    left: 35%;
+    color: rgb(154, 212, 212);
+    font-family: cursive;
+    font-size: 50px;
+    font-weight: 200;
+}
+
+.pic {
+     height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 50%;
+    color: deeppink;
+    font-family: 'Times New Roman', Times, serif;
+    padding: 1 pink;
+    z-index: 900;
+}
+
+.button {
+     justify-content: center;
+     position: fixed;
+     top: 48.5%;
+     left: 46%;
+   padding: 20px 40px rgb(255, 192, 203);
+   font-size: medium;
+   color: pink;
+   background-color: pink;
+}
